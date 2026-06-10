@@ -1,22 +1,70 @@
-# Personal Finance Starter
+# Household Liquidity Optimizer
 
-A tiny open-source project by Jenny Gu for people who want to make better long-term financial decisions without blindly following market noise.
+A tiny open-source project by Jenny Gu for households that want to make better financial decisions without blindly following generic rules or market noise.
 
-This first version focuses on one simple but important question:
+This project upgrades the familiar "3-6 months of emergency savings" rule into a scenario-based household liquidity framework.
 
-> How much emergency cash should a household hold when income risk changes?
+## Core Question
 
-## Why this matters
+> How should a household design its cash and near-cash reserves across life stages, income risk, required debt payments, and market conditions?
 
-Many people use a generic rule like "keep 3 to 6 months of expenses in cash." That rule is useful, but incomplete. A professor-level decision framework should ask better questions:
+The goal is not to hold more idle cash. The goal is to hold the right amount of liquidity in the right places.
 
-- How stable is your job or business income?
-- How many earners does the household have?
-- How flexible are your expenses?
-- How quickly could you replace income after a shock?
-- What large obligations are coming soon?
+## Why This Is Different
 
-This project turns those questions into a small, transparent calculator.
+Most people already know the generic rule:
+
+> Keep 3-6 months of expenses in cash.
+
+That rule is simple, but it ignores the real drivers of household fragility:
+
+- income volatility
+- one-earner vs. two-earner household structure
+- speed of income replacement after job loss
+- mortgage, rent, car loan, student loan, and credit card obligations
+- lifecycle stage
+- expense flexibility
+- opportunity cost of idle checking-account cash
+
+This tool reframes emergency savings as a household liquidity system.
+
+## What The Tool Does
+
+The calculator asks for:
+
+- monthly after-tax income
+- essential living expenses
+- mortgage or rent payment
+- car loan payment
+- student loan or other required loan payments
+- credit card minimum payment and balance
+- lifecycle stage
+- income risk
+- number of earners
+- income replacement speed
+- expense flexibility
+
+It then produces:
+
+- baseline, stress, and severe liquidity scenarios
+- a target reserve for each scenario
+- a simple account structure for implementation
+- warnings when high-interest credit card debt may deserve priority over excess cash
+
+## Liquidity Buckets
+
+The suggested structure is intentionally simple for non-finance households:
+
+1. Operating checking account  
+   Keep about one month of bills here for immediate payments.
+
+2. Insured high-yield savings or money market deposit account  
+   Hold the next 1-2 months of obligations here.
+
+3. Treasury-only money market fund or short Treasury bill ladder  
+   Hold the extended reserve here when same-day access is not required.
+
+This design aims to reduce idle cash drag while keeping emergency money conservative and accessible.
 
 ## Quick Start
 
@@ -28,9 +76,27 @@ python3 emergency_fund_calculator.py
 
 Then answer the prompts.
 
-## Example
+## Example Use Case
 
-If a household spends $6,000 per month and has high income risk, the calculator may recommend a larger cash buffer than the generic 3-month rule.
+A family with a mortgage, car payment, one main earner, low expense flexibility, and high income risk should not use the same liquidity rule as a debt-free two-earner household with flexible expenses.
+
+The tool makes that difference visible.
+
+## Easy Household Operating Rules
+
+- Keep one month of required bills in checking.
+- Put short-term reserves in an insured high-yield savings or money market deposit account.
+- Put extended reserves in a conservative money market fund or short Treasury bill ladder only if liquidity timing is appropriate.
+- Pay credit cards in full whenever possible.
+- If credit card debt is revolving at a high interest rate, prioritize paying it down before holding large excess reserves.
+- Recalculate after job changes, a new mortgage, a child, a major loan, or retirement.
+- Do not invest emergency money in stocks or long-term bond funds.
+
+## Important Product Distinctions
+
+- A money market deposit account is a bank deposit product and may be FDIC-insured within applicable limits.
+- A money market mutual fund is an investment product. It is generally low risk but is not FDIC-insured and can lose value.
+- Treasury bills are backed by the U.S. government, but their market value can fluctuate before maturity.
 
 ## What This Project Demonstrates
 
