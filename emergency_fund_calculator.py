@@ -110,8 +110,9 @@ def print_money_market_guidance(operating, near_term, extended, credit_card_bala
 
 
 def main():
-    print("Household Liquidity Optimizer")
-    print("-----------------------------")
+    print("Household Finance OS")
+    print("--------------------")
+    print("Module 1: Household Liquidity Optimizer")
     print("A scenario-based alternative to the generic 3-6 month rule.")
     print()
 

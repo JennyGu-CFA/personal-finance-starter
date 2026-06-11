@@ -1,8 +1,8 @@
-# Household Liquidity Optimizer
+# Household Finance OS
 
-A tiny open-source project by Jenny Gu for households that want to make better financial decisions without blindly following generic rules or market noise.
+Open-source decision tools for household liquidity, debt, investing, and life-cycle financial planning.
 
-This project upgrades the familiar "3-6 months of emergency savings" rule into a scenario-based household liquidity framework.
+This project starts by upgrading the familiar "3-6 months of emergency savings" rule into a scenario-based household liquidity framework. The broader goal is to build a practical operating system for household financial decisions.
 
 ## Core Question
 
@@ -26,7 +26,11 @@ That rule is simple, but it ignores the real drivers of household fragility:
 - expense flexibility
 - opportunity cost of idle checking-account cash
 
-This tool reframes emergency savings as a household liquidity system.
+This tool reframes emergency savings as the first module of a larger household finance operating system.
+
+## Module 1: Household Liquidity Optimizer
+
+The first module helps households decide how much conservative liquidity to hold, where to hold it, and when high-interest debt should take priority.
 
 ## What The Tool Does
 
@@ -98,17 +102,22 @@ The tool makes that difference visible.
 - A money market mutual fund is an investment product. It is generally low risk but is not FDIC-insured and can lose value.
 - Treasury bills are backed by the U.S. government, but their market value can fluctuate before maturity.
 
+## Project Roadmap
+
+Household Finance OS can grow into a public library of decision tools:
+
+- liquidity and emergency reserves
+- credit card debt payoff priority
+- mortgage vs. investing tradeoffs
+- 401(k), Roth IRA, HSA, and 529 contribution priority maps
+- insurance and risk-transfer checklists
+- macro-to-household decision frameworks
+- life-cycle financial planning case studies
+- behavioral finance guardrails
+
 ## What This Project Demonstrates
 
 This is not personalized financial advice. It is an educational decision tool that shows how personal finance can be more rigorous, dynamic, and context-aware.
-
-Future versions can add:
-
-- mortgage vs. investing decision tools
-- 401(k), Roth IRA, HSA, and 529 contribution priority maps
-- macro-to-household decision frameworks
-- behavioral finance checklists
-- case studies for real household situations
 
 ## Disclaimer
 
